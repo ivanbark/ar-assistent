@@ -10,17 +10,11 @@ This document provides a structured installation guide, an overview of the syste
 
 ```
 .root/
-├── RequirementsAnalysis
-├── TechnicalStackResearch│
-├── SAD
-├── Projectplan
 │── Implementation
 │   ├── Backend - Main API/
 │   ├── Backend - Storage API/
 │   ├── Frontend - Unity AR app/
-│   ├── demo.zip
-│   ├── TestStrategy
-│   └── TestReport
+│   └── demo
 └── README.md
 ```
 
