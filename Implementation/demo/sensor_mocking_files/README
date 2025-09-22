@@ -1,0 +1,7 @@
+# TODOS
+
+- determine the interval in which the real life data is produced
+- make a noise generator
+- code the temperature sensor
+- redifine the dockerfile
+- research real time protocols

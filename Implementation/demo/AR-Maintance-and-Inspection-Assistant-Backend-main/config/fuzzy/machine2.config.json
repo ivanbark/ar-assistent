@@ -1,0 +1,224 @@
+{
+  "machineId": "2",
+  "sensors" : ["temperature", "pressure", "vibration"],
+  "rules": [
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "High",
+        "vibration": "High"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "High",
+        "vibration": "Medium"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "High",
+        "vibration": "Low"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Medium",
+        "vibration": "High"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Medium",
+        "vibration": "Medium"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Medium",
+        "vibration": "Low"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Low",
+        "vibration": "High"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Low",
+        "vibration": "Medium"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Low",
+        "vibration": "Low"
+      },
+      "output": "Medium"
+    },
+
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "High",
+        "vibration": "High"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "High",
+        "vibration": "Medium"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "High",
+        "vibration": "Low"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Medium",
+        "vibration": "High"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Medium",
+        "vibration": "Medium"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Medium",
+        "vibration": "Low"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Low",
+        "vibration": "High"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Low",
+        "vibration": "Medium"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Low",
+        "vibration": "Low"
+      },
+      "output": "Low"
+    },
+
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "High",
+        "vibration": "High"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "High",
+        "vibration": "Medium"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "High",
+        "vibration": "Low"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Medium",
+        "vibration": "High"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Medium",
+        "vibration": "Medium"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Medium",
+        "vibration": "Low"
+      },
+      "output": "Low"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Low",
+        "vibration": "High"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Low",
+        "vibration": "Medium"
+      },
+      "output": "Low"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Low",
+        "vibration": "Low"
+      },
+      "output": "Low"
+    }
+  ]
+}

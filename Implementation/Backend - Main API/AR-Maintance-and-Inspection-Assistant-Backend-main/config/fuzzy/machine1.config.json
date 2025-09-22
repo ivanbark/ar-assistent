@@ -1,0 +1,69 @@
+{
+  "machineId": "1",
+  "sensors" : ["temperature", "pressure"],
+  "rules": [
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "High"
+      },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Medium"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "High",
+        "pressure": "Low"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "High"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Medium"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Medium",
+        "pressure": "Low"
+      },
+      "output": "Low"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "High"
+      },
+      "output": "High"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Medium"
+      },
+      "output": "Medium"
+    },
+    {
+      "conditions": {
+        "temperature": "Low",
+        "pressure": "Low"
+      },
+      "output": "Low"
+    }
+  ]
+}

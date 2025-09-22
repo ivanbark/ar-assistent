@@ -1,0 +1,61 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+  // output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("RELATIONAL_DATABASE_URL")
+}
+
+model Graph {
+  id String @id @default(uuid())
+
+  OriginX Float
+  OriginY Float
+  OriginZ Float
+
+  scale Float @default(1.0)
+
+  nodes Node[]
+}
+
+model Node {
+  id    String @id @default(uuid())
+  label String
+
+  x Float
+  y Float
+  z Float
+
+  graph   Graph  @relation(fields: [graphId], references: [id])
+  graphId String
+
+  edgesA Edge[] @relation("EdgeA")
+  edgesB Edge[] @relation("EdgeB")
+}
+
+model Edge {
+  id String @id @default(uuid())
+
+  nodeA   Node   @relation("EdgeA", fields: [nodeAId], references: [id])
+  nodeAId String
+
+  nodeB   Node   @relation("EdgeB", fields: [nodeBId], references: [id])
+  nodeBId String
+
+  @@unique([nodeAId, nodeBId])
+}
+
+model Machine {
+  id          Int    @id @default(autoincrement())
+  name        String
+  description String
+  nodeId      String
+}

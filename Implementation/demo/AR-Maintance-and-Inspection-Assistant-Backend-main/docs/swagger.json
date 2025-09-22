@@ -1,0 +1,614 @@
+{
+  "openapi": "3.0.0",
+  "paths": {
+    "/mqtt/client/status": {
+      "get": {
+        "operationId": "MqttClientController_getClientStatus",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Client status"
+          }
+        },
+        "summary": "Get the status of the MQTT client",
+        "tags": [
+          "MQTT Client Management"
+        ]
+      }
+    },
+    "/mqtt/client/disconnect": {
+      "delete": {
+        "operationId": "MqttClientController_deleteClient",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Client disconnected"
+          }
+        },
+        "summary": "Disconnect the MQTT client",
+        "tags": [
+          "MQTT Client Management"
+        ]
+      }
+    },
+    "/mqtt/client/connect": {
+      "get": {
+        "operationId": "MqttClientController_addClient",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Client connected"
+          }
+        },
+        "summary": "Connect the MQTT client",
+        "tags": [
+          "MQTT Client Management"
+        ]
+      }
+    },
+    "/mqtt/subscriptions/status": {
+      "get": {
+        "operationId": "MqttSubscriptionsController_getSubscriptionsStatus",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "List of subscribed topics"
+          }
+        },
+        "summary": "Will get a list of all subscribed topics",
+        "tags": [
+          "MQTT Subscription Management"
+        ]
+      }
+    },
+    "/mqtt/{machineId}/{sensor}": {
+      "get": {
+        "operationId": "MqttSubscriptionsController_getLiveUpdates",
+        "parameters": [
+          {
+            "name": "machineId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "sensor",
+            "required": true,
+            "in": "path",
+            "description": "Sensor type for the machine",
+            "schema": {
+              "enum": [
+                "temperature",
+                "pressure",
+                "vibration",
+                "#"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Stream of sensor events"
+          }
+        },
+        "summary": "Live stream of sensor data via SSE",
+        "tags": [
+          "MQTT Subscription Management"
+        ]
+      },
+      "delete": {
+        "operationId": "MqttSubscriptionsController_deleteMachine",
+        "parameters": [
+          {
+            "name": "machineId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "sensor",
+            "required": true,
+            "in": "path",
+            "description": "Sensor type for the machine",
+            "schema": {
+              "enum": [
+                "temperature",
+                "pressure",
+                "vibration",
+                "#"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Unsubscribed from the machine"
+          }
+        },
+        "summary": "Unsubscribe from a specific machine ID",
+        "tags": [
+          "MQTT Subscription Management"
+        ]
+      }
+    },
+    "/mqtt/all": {
+      "get": {
+        "operationId": "MqttSubscriptionsController_getAllLiveUpdates",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Stream of all sensor events"
+          }
+        },
+        "summary": "Live stream of all sensor data via SSE",
+        "tags": [
+          "MQTT Subscription Management"
+        ]
+      },
+      "delete": {
+        "operationId": "MqttSubscriptionsController_deleteAllMachines",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Unsubscribed from all machines"
+          }
+        },
+        "summary": "Unsubscribe from all machine IDs",
+        "tags": [
+          "MQTT Subscription Management"
+        ]
+      }
+    },
+    "/mqtt/latest/{machineId}/{sensor}": {
+      "get": {
+        "operationId": "MqttDebugController_getLatestData",
+        "parameters": [
+          {
+            "name": "machineId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "sensor",
+            "required": true,
+            "in": "path",
+            "description": "Sensor type for the machine",
+            "schema": {
+              "enum": [
+                "temperature",
+                "pressure",
+                "vibration",
+                "#"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Latest message"
+          }
+        },
+        "summary": "Get the latest message for a specific machine ID",
+        "tags": [
+          "MQTT Debug & Testing"
+        ]
+      }
+    },
+    "/mqtt/debug/{machineId}/{sensor}": {
+      "get": {
+        "operationId": "MqttDebugController_getIndex",
+        "parameters": [
+          {
+            "name": "machineId",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "sensor",
+            "required": true,
+            "in": "path",
+            "description": "Sensor type for the machine",
+            "schema": {
+              "enum": [
+                "temperature",
+                "pressure",
+                "vibration",
+                "#"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Live data in html"
+          }
+        },
+        "summary": "Get live data for a specific machine ID in html.",
+        "tags": [
+          "MQTT Debug & Testing"
+        ]
+      }
+    },
+    "/maintenance/latest/evaluation": {
+      "get": {
+        "operationId": "MaintenanceController_getLatestEvaluation",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Latest evaluation results"
+          }
+        },
+        "summary": "Get the latest evaluation results",
+        "tags": [
+          "Maintenance Evaluation"
+        ]
+      }
+    },
+    "/maintenance/evaluate": {
+      "get": {
+        "operationId": "MaintenanceController_getEvaluations",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "Stream of evaluation results"
+          }
+        },
+        "summary": "Stream evaluation results",
+        "tags": [
+          "Maintenance Evaluation"
+        ]
+      }
+    },
+    "/navigation/graph/{id}": {
+      "get": {
+        "description": "Fetches a graph object based on the provided graph ID.",
+        "operationId": "NavigationController_getGraph",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Graph ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "required": false,
+            "in": "query",
+            "description": "Return type of the graph (deep or shallow)",
+            "schema": {
+              "enum": [
+                "deep",
+                "shallow"
+              ],
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Graph object retrieved successfully."
+          },
+          "400": {
+            "description": "Bad request. Graph ID is required or invalid."
+          }
+        },
+        "summary": "Get a graph by its ID",
+        "tags": [
+          "Pathfinding & Navigation"
+        ]
+      }
+    },
+    "/navigation/node/{nodeId}": {
+      "get": {
+        "description": "Fetches a node object based on the provided node ID.",
+        "operationId": "NavigationController_getNode",
+        "parameters": [
+          {
+            "name": "nodeId",
+            "required": true,
+            "in": "path",
+            "description": "Node ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Node object retrieved successfully."
+          },
+          "400": {
+            "description": "Bad request. Node ID is required or invalid."
+          }
+        },
+        "summary": "Get a node by its ID",
+        "tags": [
+          "Pathfinding & Navigation"
+        ]
+      }
+    },
+    "/navigation/path": {
+      "get": {
+        "description": "Finds a path between two nodes using the A* algorithm. Optionally, specify the type of path (deep or shallow).",
+        "operationId": "NavigationController_getPath",
+        "parameters": [
+          {
+            "name": "type",
+            "required": false,
+            "in": "query",
+            "description": "Type of path to return (deep or shallow)",
+            "schema": {
+              "enum": [
+                "deep",
+                "shallow"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "name": "to",
+            "required": true,
+            "in": "query",
+            "description": "Destination node ID",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "from",
+            "required": true,
+            "in": "query",
+            "description": "Starting node ID",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Path found successfully."
+          },
+          "400": {
+            "description": "Bad request. \"from\" and \"to\" parameters are required."
+          },
+          "404": {
+            "description": "Path not found between the specified nodes."
+          }
+        },
+        "summary": "Get a path between two nodes",
+        "tags": [
+          "Pathfinding & Navigation"
+        ]
+      }
+    },
+    "/navigation/nearest": {
+      "get": {
+        "description": "Finds the nearest node to the specified coordinates (x, y, z). Optionally, specify the return type (shallow or deep).",
+        "operationId": "NavigationController_getNearestNode",
+        "parameters": [
+          {
+            "name": "returnType",
+            "required": false,
+            "in": "query",
+            "description": "Return type of the nearest node (shallow or deep)",
+            "schema": {
+              "enum": [
+                "shallow",
+                "deep"
+              ],
+              "type": "string"
+            }
+          },
+          {
+            "name": "yThreshold",
+            "required": false,
+            "in": "query",
+            "description": "Optional Y threshold for filtering nodes",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "z",
+            "required": true,
+            "in": "query",
+            "description": "Z coordinate of the search point",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "y",
+            "required": true,
+            "in": "query",
+            "description": "Y coordinate of the search point",
+            "schema": {
+              "type": "number"
+            }
+          },
+          {
+            "name": "x",
+            "required": true,
+            "in": "query",
+            "description": "X coordinate of the search point",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Nearest node found successfully."
+          },
+          "400": {
+            "description": "Bad request. \"x\", \"y\", and \"z\" query parameters are required."
+          },
+          "404": {
+            "description": "No nodes found near the specified coordinates."
+          }
+        },
+        "summary": "Get the nearest node to given coordinates",
+        "tags": [
+          "Pathfinding & Navigation"
+        ]
+      }
+    },
+    "/machines/{id}": {
+      "get": {
+        "description": "Retrieves a single machine using its unique ID.",
+        "operationId": "MachineController_getMachineById",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Unique identifier of the machine",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Machine retrieved successfully.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "example": {
+                    "id": 1,
+                    "name": "CNC Router",
+                    "description": "Computer-controlled milling machine for precision parts."
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Machine not found with the provided ID."
+          }
+        },
+        "summary": "Get a machine by ID",
+        "tags": [
+          "Machines"
+        ]
+      }
+    },
+    "/machines": {
+      "get": {
+        "description": "Retrieves a list of all available machines.",
+        "operationId": "MachineController_getAllMachines",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "List of machines retrieved successfully.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "example": [
+                    {
+                      "id": 1,
+                      "name": "CNC Router",
+                      "description": "Computer-controlled milling machine for precision parts."
+                    },
+                    {
+                      "id": 2,
+                      "name": "3D Printer",
+                      "description": "Fused deposition modeling printer for rapid prototyping."
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "summary": "Get all machines",
+        "tags": [
+          "Machines"
+        ]
+      }
+    },
+    "/machines/{id}/node": {
+      "get": {
+        "description": "Retrieves the nodeId associated with the given machine ID.",
+        "operationId": "MachineController_getMachineNodeId",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "description": "Unique identifier of the machine",
+            "schema": {
+              "type": "number"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "nodeId retrieved successfully.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "example": {
+                    "nodeId": "node-A1"
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Machine not found with the provided ID."
+          }
+        },
+        "summary": "Get nodeId by machine ID",
+        "tags": [
+          "Machines"
+        ]
+      }
+    }
+  },
+  "info": {
+    "title": "AR Maintenance & Inspection Assistant API",
+    "description": "API documentation for the AR Maintenance & Inspection Assistant. This API provides endpoints for managing and monitoring AR devices, including MQTT subscriptions, device status, and more.",
+    "version": "1.0",
+    "contact": {}
+  },
+  "tags": [
+    {
+      "name": "MQTT Client Management",
+      "description": "Connect/disconnect the backend to the MQTT broker."
+    },
+    {
+      "name": "MQTT Subscription Management",
+      "description": "Manage subscriptions to MQTT topics per machine and sensor."
+    },
+    {
+      "name": "MQTT Debug & Testing",
+      "description": "Endpoints for SSE streaming and latest message retrieval."
+    },
+    {
+      "name": "Maintenance Evaluation",
+      "description": "Endpoints for evaluating machine maintenance urgency/priority based on real-time sensor data."
+    }
+  ],
+  "servers": [],
+  "components": {
+    "schemas": {}
+  }
+}

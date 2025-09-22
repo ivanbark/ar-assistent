@@ -1,0 +1,137 @@
+services:
+  relational-db:
+    image: postgres:17
+    container_name: AR_Assistant_RelationalDB
+    env_file: .env.development
+    ports:
+      - '5433:5432'
+    volumes:
+      - AR_Assistant_RelationalDB:/var/lib/postgresql/data
+
+  timeseries-db:
+    image: timescale/timescaledb:latest-pg17
+    container_name: AR_Assistant_TimeseriesDB
+    env_file: .env.development
+    ports:
+      - '5434:5432'
+    volumes:
+      - AR_Assistant_TimeseriesDB:/var/lib/postgresql/data
+
+  api:
+    build: './AR-Maintance-and-Inspection-Assistant-Backend-main/'
+    container_name: main-api
+    env_file: .env.development
+    ports:
+      - '3000:3000'
+    depends_on:
+      - mqtt5
+      - timeseries-db
+      - relational-db
+
+  storage:
+    build: './AR-Maintance-and-Inspection-Assistant-Storage-main/'
+    container_name: storage
+    env_file: .env.development
+    depends_on:
+      - mqtt5
+      - timeseries-db
+
+  mqtt5:
+    image: eclipse-mosquitto
+    container_name: mqtt5
+    ports:
+      - "1883:1883"
+      - "9001:9001"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config:rw
+      - ./mosquitto/data:/mosquitto/data:rw
+      - ./mosquitto/log:/mosquitto/log:rw
+    restart: unless-stopped
+
+  temperature_sensor:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: temperatureSensor
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=temperature
+      - MACHINE_ID=1
+    depends_on:
+      - mqtt5
+
+  pressure_sensor:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: pressureSensor
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=pressure
+      - MACHINE_ID=1
+    depends_on:
+      - mqtt5
+
+  temperature_sensor2:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: temperatureSensor2
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=temperature
+      - MACHINE_ID=2
+    depends_on:
+      - mqtt5
+
+  pressure_sensor2:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: pressureSensor2
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=pressure
+      - MACHINE_ID=2
+    depends_on:
+      - mqtt5
+
+  vibration_sensor2:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: vibrationSensor2
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=vibration
+      - MACHINE_ID=2
+    depends_on:
+      - mqtt5
+
+  vibration_sensor3:
+    build: 
+      context: ./sensor_mocking_files
+      dockerfile: ./Dockerfile
+    container_name: vibrationSensor3
+    environment:
+      - PORT=3000
+      - MQTT_URL=mqtt://mqtt5:1883
+      - MQTT_TOPIC=vibration
+      - MACHINE_ID=3
+    depends_on:
+      - mqtt5
+
+volumes:
+  AR_Assistant_RelationalDB:
+    driver: local
+  AR_Assistant_TimeseriesDB:
+    driver: local
+
+networks:
+  default:
+    name: mqtt5-network

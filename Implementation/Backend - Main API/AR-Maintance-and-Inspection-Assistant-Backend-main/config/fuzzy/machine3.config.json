@@ -1,0 +1,18 @@
+{
+  "machineId": "3",
+  "sensors": ["vibration"],
+  "rules": [
+    {
+      "conditions": { "vibration": "High" },
+      "output": "VeryHigh"
+    },
+    {
+      "conditions": { "vibration": "Medium" },
+      "output": "Medium"
+    },
+    {
+      "conditions": { "vibration": "Low" },
+      "output": "Low"
+    }
+  ]
+}

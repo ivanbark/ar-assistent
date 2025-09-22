@@ -1,0 +1,329 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: referenceImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5437580544799189013
+  m_GuidHigh: 18147095202621416601
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5662352237405848837
+      m_GuidHigh: 9644606233146311809
+    m_SerializedTextureGuid:
+      m_GuidLow: 2780096203369816764
+      m_GuidHigh: 14544880289543449896
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5118219406682329405
+      m_GuidHigh: 1207723441759982235
+    m_SerializedTextureGuid:
+      m_GuidLow: 12264531755594987626
+      m_GuidHigh: 4776186183963258216
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 2
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5674201883873556989
+      m_GuidHigh: 17457836397142825142
+    m_SerializedTextureGuid:
+      m_GuidLow: 3671581544131902261
+      m_GuidHigh: 5671991701842651977
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 3
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5154640984183076991
+      m_GuidHigh: 4296542462167723957
+    m_SerializedTextureGuid:
+      m_GuidLow: 2955643153545470580
+      m_GuidHigh: 1837503194024274394
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 4
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5739336247816102928
+      m_GuidHigh: 11359842198208996529
+    m_SerializedTextureGuid:
+      m_GuidLow: 1861121397745763732
+      m_GuidHigh: 9192489675533676872
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 5
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5158073468779843208
+      m_GuidHigh: 356582053249542053
+    m_SerializedTextureGuid:
+      m_GuidLow: 10003741124383310413
+      m_GuidHigh: 11935993603767685371
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 6
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4954057430164446661
+      m_GuidHigh: 5022694906119195556
+    m_SerializedTextureGuid:
+      m_GuidLow: 12854601207971210781
+      m_GuidHigh: 4416644778067320536
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 7
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5344603584799596120
+      m_GuidHigh: 10485711850455167646
+    m_SerializedTextureGuid:
+      m_GuidLow: 2392796374907383324
+      m_GuidHigh: 11217394249426535258
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 8
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4876689936403909417
+      m_GuidHigh: 2334633683042435
+    m_SerializedTextureGuid:
+      m_GuidLow: 16421256745284078663
+      m_GuidHigh: 17220305462496855433
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 9
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5717230780699956995
+      m_GuidHigh: 15608377195591227827
+    m_SerializedTextureGuid:
+      m_GuidLow: 14255095005711451348
+      m_GuidHigh: 14350242131116245930
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 10
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5114254191301850047
+      m_GuidHigh: 2154495809652564918
+    m_SerializedTextureGuid:
+      m_GuidLow: 15227949380499391321
+      m_GuidHigh: 11768759779382130923
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 11
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4992462400784899358
+      m_GuidHigh: 2466068902863175346
+    m_SerializedTextureGuid:
+      m_GuidLow: 9265046787469272501
+      m_GuidHigh: 6409798209539633370
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 12
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5149743977435024532
+      m_GuidHigh: 6342194040514720393
+    m_SerializedTextureGuid:
+      m_GuidLow: 10841551693745682934
+      m_GuidHigh: 7593536598330410347
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 13
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5684935016470157477
+      m_GuidHigh: 3783171217724257204
+    m_SerializedTextureGuid:
+      m_GuidLow: 4437452590492212718
+      m_GuidHigh: 13505502087390228873
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 14
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4831072752599217764
+      m_GuidHigh: 12799424036257969290
+    m_SerializedTextureGuid:
+      m_GuidLow: 10422546950705140126
+      m_GuidHigh: 10254307405124652938
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 15
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5113401802842683085
+      m_GuidHigh: 8203066219466740128
+    m_SerializedTextureGuid:
+      m_GuidLow: 11719597610568363199
+      m_GuidHigh: 1269271069843448922
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 16
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5584660104238488811
+      m_GuidHigh: 13869233587513516674
+    m_SerializedTextureGuid:
+      m_GuidLow: 10899966827149204219
+      m_GuidHigh: 17842155324451532728
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 17
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5315969986293615939
+      m_GuidHigh: 16260409121497977251
+    m_SerializedTextureGuid:
+      m_GuidLow: 2266541535111525371
+      m_GuidHigh: 8852456793251215114
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 18
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5011708927053308087
+      m_GuidHigh: 4849755534270069182
+    m_SerializedTextureGuid:
+      m_GuidLow: 1505519140713206364
+      m_GuidHigh: 12741141738967588601
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 19
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4771273084674625148
+      m_GuidHigh: 5840150450263450529
+    m_SerializedTextureGuid:
+      m_GuidLow: 4887796609091863636
+      m_GuidHigh: 9742540172571156088
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 20
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5745126868480871772
+      m_GuidHigh: 16226584221330130835
+    m_SerializedTextureGuid:
+      m_GuidLow: 9580380302521635544
+      m_GuidHigh: 1064174066406470635
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 21
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4924472956241139168
+      m_GuidHigh: 8726807799199495350
+    m_SerializedTextureGuid:
+      m_GuidLow: 13570582182500662690
+      m_GuidHigh: 6640592317352333739
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 22
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5596604644904943066
+      m_GuidHigh: 12907825720324610729
+    m_SerializedTextureGuid:
+      m_GuidLow: 15660365482577622970
+      m_GuidHigh: 10193227466287245432
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 23
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5170233200260456142
+      m_GuidHigh: 3523484507531115414
+    m_SerializedTextureGuid:
+      m_GuidLow: 18312969359094701344
+      m_GuidHigh: 3232054781099175931
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 24
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5088463106516992151
+      m_GuidHigh: 14124643066038202810
+    m_SerializedTextureGuid:
+      m_GuidLow: 13372421428787776670
+      m_GuidHigh: 3525755959172959562
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 25
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5383674419127132619
+      m_GuidHigh: 18002024693286915475
+    m_SerializedTextureGuid:
+      m_GuidLow: 12350124866878440995
+      m_GuidHigh: 5315575199041875576
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 26
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4814979726037471060
+      m_GuidHigh: 7960436865397335949
+    m_SerializedTextureGuid:
+      m_GuidLow: 13012175643237681741
+      m_GuidHigh: 10033631385081435051
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 27
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5470760205543806678
+      m_GuidHigh: 3794578078328310972
+    m_SerializedTextureGuid:
+      m_GuidLow: 17722837374690579063
+      m_GuidHigh: 17118237012129451179
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 28
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5486439811071850866
+      m_GuidHigh: 6596730766541014401
+    m_SerializedTextureGuid:
+      m_GuidLow: 11625117772352311761
+      m_GuidHigh: 15860734771220946856
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 29
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5753450829992482241
+      m_GuidHigh: 17316977771113441669
+    m_SerializedTextureGuid:
+      m_GuidLow: 104810429175807672
+      m_GuidHigh: 5612270926823465915
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 30
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5133137124267511368
+      m_GuidHigh: 17541553715434334355
+    m_SerializedTextureGuid:
+      m_GuidLow: 12047419848140703503
+      m_GuidHigh: 13625040380808915386
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: 0
+    m_Texture: {fileID: 0}

@@ -1,0 +1,82 @@
+# ========== Unity Core ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds*/
+[Bb]uildCache/
+[Ll]ogs/
+[Mm]emoryCaptures/
+.utmp/
+
+# ========== Unity User Settings ==========
+UserSettings/
+
+# ========== Unity Collaborate / Plastic SCM ==========
+.collabignore
+.collab/
+PlasticSCM/
+
+# ========== Unity Asset Store Tools ==========
+Assets/AssetStoreTools*
+
+# ========== Auto-Generated Files ==========
+*.generated.cs
+
+# ========== Crash Reporting / Analytics ==========
+crashlytics-build.properties
+fabric.properties
+
+# ========== StreamingAssets & Addressables (if auto-generated) ==========
+Assets/StreamingAssets/**/*.bin
+Assets/StreamingAssets/**/*.json
+
+# ========== Visual Studio / MonoDevelop ==========
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+.vsconfig
+
+# ========== IDEs / Editor Settings ==========
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# ========== VSCode ==========
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ========== OS Junk ==========
+.DS_Store
+Thumbs.db
+
+# ========== Mobile Build Artifacts ==========
+*.apk
+*.aab
+*.ipa
+
+# ========== Android / Gradle ==========
+.gradle/
+**/build/
+**/local.properties
+**/gradle.properties
+**/gradlew
+**/gradlew.bat
+
+# ========== Unity Cache Server (optional) ==========
+UnityCache/
